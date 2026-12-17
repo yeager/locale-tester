@@ -35,3 +35,7 @@ locale-tester = "locale_tester.main:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/locale-tester.svg", "data/icons/se.danielnylander.LocaleTester.svg"]
+"share/applications" = ["data/se.danielnylander.LocaleTester.desktop"]

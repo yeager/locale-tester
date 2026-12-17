@@ -1,0 +1,12 @@
+{
+  "name": "locale-tester",
+  "version": "0.2.8",
+  "module": "locale_tester",
+  "python_path": "src",
+  "entry": "locale_tester.main:main",
+  "icon": "locale-tester",
+  "description": "GTK4/Adwaita app for testing and comparing locale behavior on Linux",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
